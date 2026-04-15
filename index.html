@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fizyoterapist Burak Berke Bek | İzmir</title>
+    <!-- Tailwind CSS (Derlemeye gerek kalmadan doğrudan kullanım için CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Hero bölümü için arkaplan karartması */
+        .hero-overlay {
+            background-color: rgba(15, 23, 42, 0.7); /* Slate-900 with opacity */
+        }
+    </style>
+    <style>
+    /* Kaydırma çubuğunu gizler ama işlevi korur */
+    .no-scrollbar::-webkit-scrollbar {
+        display: none;
+    }
+    .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+</style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans antialiased">
+
+    <!-- NAVBAR -->
+    <header class="bg-white shadow-sm fixed w-full top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-xl md:text-2xl font-bold text-blue-900 tracking-tight">
+                FztBurakBerkeBEK.com
+            </a>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#hakkimda" class="text-gray-600 hover:text-blue-600 font-medium transition">Hakkımda</a>
+                <a href="#uzmanliklar" class="text-gray-600 hover:text-blue-600 font-medium transition">Uzmanlık Alanları</a>
+                <a href="#iletisim" class="text-gray-600 hover:text-blue-600 font-medium transition">İletişim</a>
+            </nav>
+            <!-- Mobil menü butonu (Opsiyonel olarak eklenebilir, şimdilik basit tuttum) -->
+            <a href="#iletisim" class="md:hidden text-blue-600 font-bold">İletişim</a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION (Ana Karşılama Ekranı) -->
+    <!-- Arkaplan resmini arkadaşının kliniği veya jenerik bir fizyoterapi resmiyle değiştirebilirsin -->
+    <section class="relative mt-16 h-[70vh] flex items-center justify-center bg-cover bg-center" 
+             style="background-image: url('https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80');">
+        <div class="absolute inset-0 hero-overlay"></div>
+        <div class="relative z-10 text-center text-white px-4 max-w-3xl">
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-6 leading-tight">Sağlıklı Bir Beden,<br>Özgür Bir Yaşam</h1>
+            <p class="text-lg md:text-xl mb-8 text-gray-200">Ağrılarınızla yaşamayı öğrenmeyin. Uzman fizyoterapi ve manuel terapi desteğiyle hayat kalitenizi artırın.</p>
+            <a href="#iletisim" class="inline-block bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-md text-lg font-semibold transition shadow-lg">
+                İletişim Bilgilerini Gör
+            </a>
+        </div>
+    </section>
+
+    <!-- HAKKIMDA SECTION -->
+    <section id="hakkimda" class="py-20 bg-white">
+        <div class="container mx-auto px-6 max-w-5xl">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <!-- Arkadaşının Profil Fotoğrafı -->
+                <div class="w-full md:w-1/3">
+                    <img src="doc1.jpeg" alt="Fzt. Burak Berke Bek" class="rounded-lg shadow-xl w-full object-cover">
+                </div>
+                <div class="w-full md:w-2/3">
+                    <h2 class="text-3xl font-bold text-blue-900 mb-6">Hakkımda</h2>
+                    <p class="text-gray-600 mb-4 leading-relaxed">
+                        Merhaba, ben Fizyoterapist Burak Berke BEK. İzmir Demokrasi Üniversitesi Fizyoterapi ve Rehabilitasyon bölümünden mezun olduktan sonra, kas-iskelet sistemi rahatsızlıkları ve manuel terapi alanında eğitimler aldım.
+                    </p>
+                    <p class="text-gray-600 mb-4 leading-relaxed">
+                        Kariyerim boyunca yüzlerce hastanın ağrısız bir hayata dönmesine yardımcı oldum. Amacım, sadece semptomları değil, ağrının kaynağını bularak kalıcı çözümler üretmektir.
+                    </p>
+                    <ul class="mt-6 space-y-2 text-gray-700 font-medium">
+                        <li class="flex items-center"><svg class="w-5 h-5 text-blue-600 mr-2" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg> Bütüncül Yaklaşım</li>
+                        <li class="flex items-center"><svg class="w-5 h-5 text-blue-600 mr-2" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg> Kişiye Özel Egzersiz Programları</li>
+                        <li class="flex items-center"><svg class="w-5 h-5 text-blue-600 mr-2" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg> Güncel Tedavi Yöntemleri</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- UZMANLIK ALANLARI SECTION -->
+    <section id="uzmanliklar" class="py-20 bg-gray-50 scroll-mt-20">
+        <div class="container mx-auto px-6 max-w-6xl">
+            <h2 class="text-3xl font-bold text-center text-blue-900 mb-12">Uzmanlık Alanları & Uygulamalar</h2>
+            
+            <!-- MOBİLDE SAĞA KAYDIRMALI (FLEX), MASAÜSTÜNDE 3'LÜ IZGARA (GRID) YAPISI -->
+            <div class="flex md:grid md:grid-cols-3 gap-6 overflow-x-auto snap-x snap-mandatory pb-8 md:pb-0 no-scrollbar">
+                
+                <!-- Kart 1: Manuel Terapi -->
+                <div class="snap-center shrink-0 w-[85vw] md:w-auto bg-white p-8 rounded-lg shadow-sm border border-gray-100 hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-800">Manuel Terapi</h3>
+                    <p class="text-gray-600">Eklemlerdeki hareket kısıtlılıklarını gidermek ve ağrıyı azaltmak için elle uygulanan özel tekniklerdir.</p>
+                </div>
+
+                <!-- Kart 2: Bel ve Boyun Fıtığı -->
+                <div class="snap-center shrink-0 w-[85vw] md:w-auto bg-white p-8 rounded-lg shadow-sm border border-gray-100 hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-800">Bel ve Boyun Fıtığı</h3>
+                    <p class="text-gray-600">Omurga sağlığını geri kazandırmak, sinir basısını azaltmak için uygulanan spesifik egzersiz ve tedavi programları.</p>
+                </div>
+
+                <!-- Kart 3: Sporcu Rehabilitasyonu -->
+                <div class="snap-center shrink-0 w-[85vw] md:w-auto bg-white p-8 rounded-lg shadow-sm border border-gray-100 hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-800">Sporcu Rehabilitasyonu</h3>
+                    <p class="text-gray-600">Spor yaralanmaları sonrası spora güvenli dönüşü sağlamak için tasarlanmış kuvvet ve esneklik çalışmaları.</p>
+                </div>
+
+                <!-- Kart 4: Kupa Terapisi -->
+                <div class="snap-center shrink-0 w-[85vw] md:w-auto bg-white p-8 rounded-lg shadow-sm border border-gray-100 hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-lg flex items-center justify-center mb-6">
+                        <!-- Kupa / Damla İkonu -->
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-800">Kupa Terapisi</h3>
+                    <p class="text-gray-600">Vakumlama yöntemiyle kan dolaşımını artırarak kas gerginliklerini azaltan ve hücresel iyileşmeyi hızlandıran geleneksel tedavi.</p>
+                </div>
+
+                <!-- Kart 5: Graston Tedavisi -->
+                <div class="snap-center shrink-0 w-[85vw] md:w-auto bg-white p-8 rounded-lg shadow-sm border border-gray-100 hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-lg flex items-center justify-center mb-6">
+                        <!-- Medikal Alet / İyileşme İkonu -->
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-800">Graston Tedavisi</h3>
+                    <p class="text-gray-600">Özel çelik aletler kullanılarak, yumuşak doku hasarlarını ve kas zarlarındaki (fasya) yapışıklıkları çözen modern bir teknik.</p>
+                </div>
+
+                <!-- Kart 6: Klinik Masaj -->
+                <div class="snap-center shrink-0 w-[85vw] md:w-auto bg-white p-8 rounded-lg shadow-sm border border-gray-100 hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-lg flex items-center justify-center mb-6">
+                        <!-- El / Masaj İkonu -->
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 11.5V14m0-2.5v-6a1.5 1.5 0 113 0m-3 6a1.5 1.5 0 00-3 0v2a7.5 7.5 0 0015 0v-5a1.5 1.5 0 00-3 0m-6-3V11m0-5.5v-1a1.5 1.5 0 013 0v1m0 0V11m0-5.5a1.5 1.5 0 013 0v3m0 0V11"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-800">Klinik Masaj</h3>
+                    <p class="text-gray-600">Sıradan bir masajdan farklı olarak, anatomik bilgi ışığında doğrudan ağrı kaynağına ve spazmlara yönelik uygulanan medikal dokunuşlar.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- İLETİŞİM (Sadece Bilgi) SECTION -->
+    <section id="iletisim" class="py-20 bg-blue-900 text-white">
+        <div class="container mx-auto px-6 max-w-4xl text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">İletişim & Randevu</h2>
+            <p class="text-blue-200 mb-12 text-lg">Randevu oluşturmak veya detaylı bilgi almak için aşağıdaki iletişim kanallarından bana ulaşabilirsiniz.</p>
+            
+            <div class="bg-white text-gray-800 rounded-lg p-8 md:p-12 shadow-2xl flex flex-col md:flex-row justify-around items-center gap-8">
+                
+                <!-- Telefon -->
+                <div class="flex flex-col items-center">
+                    <div class="w-16 h-16 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center mb-4">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                    </div>
+                    <h4 class="text-gray-500 font-semibold mb-1">Telefon / WhatsApp</h4>
+                    <!-- 'tel:' etiketi sayesinde mobilde tıklayınca arama ekranı açılır, ama form vs yoktur -->
+                    <a href="tel:+905077973817" class="text-2xl font-bold text-blue-900 hover:text-blue-600 transition">+90 507 797 38 17</a>
+                </div>
+
+                <div class="hidden md:block w-px h-24 bg-gray-200"></div>
+
+                <!-- E-Posta -->
+                <div class="flex flex-col items-center">
+                    <div class="w-16 h-16 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center mb-4">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                    </div>
+                    <h4 class="text-gray-500 font-semibold mb-1">E-Posta</h4>
+                    <!-- 'mailto:' etiketi sayesinde tıklayınca mail uygulaması açılır -->
+                    <a href="mailto:info@fztisimsoyisim.com" class="text-xl font-bold text-blue-900 hover:text-blue-600 transition">begberke@gmail.com</a>
+                </div>
+
+            </div>
+
+            <!-- Opsiyonel Adres Kısmı (İstemezsen Silebilirsin) -->
+            <div class="mt-12 text-blue-200">
+                <p><strong>Adres:</strong> Karabağlar / İzmir</p>
+                <p class="text-sm mt-2 opacity-75">Sadece randevu ile hasta kabul edilmektedir.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-900 text-gray-400 py-6 text-center">
+        <div class="container mx-auto px-6">
+            <p>&copy; 2026 Fzt. Burak Berke Bek. Tüm Hakları Saklıdır.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
